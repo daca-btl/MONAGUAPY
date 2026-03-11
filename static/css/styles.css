@@ -1,0 +1,16 @@
+:root {
+        /* Esto sobrescribe el verde de Bootstrap por el de tu marca */
+        --bs-success-rgb: 59, 100, 63; /* Corresponde a #3B643F */
+        --bs-success: #3B643F;
+    }
+
+    body { font-family: 'Poppins', sans-serif; }
+
+    .hero-section {
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/img/Fondo2.jpg') center/cover no-repeat;
+        min-height: 100vh;
+    }
+
+    /* Efecto de elevación */
+    .card-hover { transition: transform 0.3s ease; }
+    .card-hover:hover { transform: translateY(-10px); }
